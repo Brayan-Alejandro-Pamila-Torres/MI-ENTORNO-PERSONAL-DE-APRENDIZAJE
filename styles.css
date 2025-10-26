@@ -1,0 +1,110 @@
+/* Configuración Global */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    color: #1a237e; /* Un azul oscuro */
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    border-bottom: 2px solid #3949ab; /* Un azul medio */
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+h3 {
+    font-size: 1.4rem;
+    color: #3949ab;
+}
+
+p {
+    font-weight: 300;
+}
+
+/* Encabezado */
+header {
+    background-color: #1a237e;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+/* Estilo de Tarjetas (Cards) */
+.card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem 2rem;
+    margin-bottom: 25px;
+}
+
+/* Sección de Herramientas (Grid) */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+    gap: 20px; /* Espacio entre las tarjetas */
+}
+
+.grid-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    width: 50px; /* Ajusta el tamaño de los logos */
+    height: 50px;
+    margin-bottom: 15px;
+}
+
+/* Pie de página */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 0.9rem;
+    color: #777;
+    border-top: 1px solid #ddd;
+}
+
+/* --- Responsividad para móviles --- */
+@media (max-width: 768px) {
+    .grid-container {
+        /* Cambia a 1 columna en pantallas pequeñas */
+        grid-template-columns: 1fr; 
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.7rem;
+    }
+}
+#title {
+    text-align: center;
+    font-size: 4.5rem !important;
+    font-weight: 700;
+    color: #1a237e;
+    margin: 20px 0;
+}
